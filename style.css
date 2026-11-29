@@ -1,0 +1,157 @@
+body {
+  background-color: #F2F4F2;
+  color: rgb(33, 33, 33);
+  font-family: 'Garamond';
+  word-wrap: break-word;
+  margin: 0;
+}
+
+.topnav {
+  background-color: #EAEAEA;
+  overflow: auto;
+  padding: 30px 20px;
+}
+
+.topnav a {
+  float: center;
+  color: #1f1f1f;
+  padding: 20px 70px;
+  text-align: center;
+  text-decoration: none;
+  font-size: 25px;
+}
+
+.topnav a:hover {
+  background-color: #ddd;
+  color: rgb(31, 31, 31);
+}
+
+.topnav a.active {
+  background-color: #04AA6D;
+  color: rgb(28, 28, 28);
+}
+
+button:hover {
+  animation: pulse 1s infinite; /* Play the pulse animation continuously on hover */
+}
+
+.button {
+  background-color: #252525;
+  border: none;
+  color: rgb(46, 46, 46);
+  padding: 15px 32px;
+  text-align: center;
+  text-decoration: none;
+  display: flex;
+  font-size: 20px;
+  margin: 4px 2px;
+  cursor: pointer;
+}
+
+.centre {
+  display: flex;
+  flex-wrap: wrap;
+  margin-left: auto;
+  margin-right: auto;
+  justify-content: center;
+  align-items: center;
+}
+
+.left {
+  padding: 0px 60px;
+  float: left;
+}
+
+.right {
+  padding: 0px 60px;
+  float: right;
+}
+
+h1 {text-align: center; font-size: 45px;}
+h2 {text-align: center;}
+h3 {text-align: center;}
+p {text-align: center; padding-left: 10%; padding-right: 10%; font-size: 25px;}
+
+.text-block {
+  font-size: 40px;
+  background-color: #F2F4F2;
+  color: rgb(20, 20, 20); 
+}
+
+.text-block-2 {
+  text-align: center;
+  display: flex;
+  float: center;
+  flex-wrap: wrap;
+  font-size: 20px;
+  background-color: #F2F4F2;
+  color: rgb(20, 20, 20);
+  padding-bottom: 50px;
+  justify-content: center;
+  align-items: center;
+}
+
+.text-block-3 {
+  text-align: center;
+  display: flex;
+  flex-wrap: wrap;
+  margin-left: auto;
+  margin-right: auto;
+  bottom: 100px;
+  top: 100px;
+  right: 20px;
+  font-size: 40px;
+  background-color: #F2F4F2;
+  color: rgb(20, 20, 20);
+  padding-left: 600px;
+  padding-right: 600px;
+  padding-top: 50px;
+  padding-bottom: 50px;
+}
+
+.image-aboutme-layout {
+  display: flex;
+  line-height: 0;
+  flex-wrap: wrap;
+  margin-left: auto;
+  margin-right: auto;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding-top: 2%;
+  padding-bottom: 2%;
+}
+
+.image-aboutme-layout img {
+   border: 10%;
+   padding-right: 1%;
+   padding-left: 1%;
+}
+
+
+.container {
+  align-content: center;
+  display: grid;
+  gap: 5.2%;
+  grid-template-columns: 20% 20% 20% 20%;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  padding-left: 2.3%;
+}
+.container div {
+  padding: 5px;
+  font-size: 28px;
+  text-align: center;
+}
+
+.logos { 
+  background-color: #ffffff;
+  font-size: 25px;
+  display: flex;
+  flex-wrap: wrap;
+  margin-left: auto;
+  margin-right: auto;
+  justify-content: center;
+  align-items: center;
+  gap: 2%;
+}
