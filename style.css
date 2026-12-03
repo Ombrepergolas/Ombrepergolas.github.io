@@ -79,8 +79,9 @@ p {text-align: center; padding-left: 5%; padding-right: 5%; font-size: 11px;}
 }
 
 .flex-section {
-  display: flex;
+  display: grid;
   align-items: center;
+  grid-template-columns: 70% auto;
 }
 
 .text-block-2 {
