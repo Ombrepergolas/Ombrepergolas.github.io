@@ -1,7 +1,7 @@
 body {
   background-color: #F2F4F2;
   color: rgb(33, 33, 33);
-  font-family: 'Garamond';
+  font-family: 'EB Garamond';
   word-wrap: break-word;
   margin: 0;
 }
@@ -73,9 +73,14 @@ h3 {text-align: center;}
 p {text-align: center; padding-left: 5%; padding-right: 5%; font-size: 11px;}
 
 .text-block {
-  font-size: 14px;
+  font-size: 11px;
   background-color: #F2F4F2;
   color: rgb(20, 20, 20); 
+}
+
+.flex-section {
+  display: flex;
+  align-items: center;
 }
 
 .text-block-2 {
