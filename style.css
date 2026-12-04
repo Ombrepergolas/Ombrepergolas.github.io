@@ -105,7 +105,7 @@ p {text-align: center; padding-left: 5%; padding-right: 5%;}
   float: center;
   flex-wrap: wrap;
   font-size: 20px;
-  background-color: #F2F4F2;
+  background-color: #c4c4c4;
   color: rgb(20, 20, 20);
   padding-bottom: 50px;
   justify-content: center;
@@ -121,11 +121,11 @@ p {text-align: center; padding-left: 5%; padding-right: 5%;}
   bottom: 100px;
   top: 100px;
   right: 20px;
-  font-size: 40px;
-  background-color: #F2F4F2;
+  background-color: #b8b8b8;
   color: rgb(20, 20, 20);
-  padding-left: 600px;
-  padding-right: 600px;
+  font-size: 15px;
+  padding-left: 20%;
+  padding-right: 5%;
   padding-top: 50px;
   padding-bottom: 50px;
 }
