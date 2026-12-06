@@ -153,10 +153,11 @@ p {text-align: center; padding-left: 5%; padding-right: 5%;}
 .container {
   align-content: center;
   display: grid;
+  flex-wrap: wrap;
   gap: 5.2%;
   grid-template-columns: 20% 20% 20% 20%;
-  padding-top: 10px;
-  padding-bottom: 10px;
+  padding-top: 10%;
+  padding-bottom: 10%;
   padding-left: 2.3%;
   padding-right: -1%;
 }
