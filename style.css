@@ -1,5 +1,4 @@
 body {
-  background-color: #F2F4F2;
   color: rgb(33, 33, 33);
   font-family: 'EB Garamond';
   word-wrap: break-word;
@@ -11,6 +10,35 @@ body {
     font-size: 24px;
   }
 } 
+
+        /* Mobile styles */
+        @media (max-width: 480px) {
+            body {
+                font-size: 14px;
+            }
+        }
+
+        /* Tablet styles */
+        @media (min-width: 481px) and (max-width: 768px) {
+            body {
+                font-size: 16px;
+            }
+        }
+
+        /* Desktop styles */
+        @media (min-width: 769px) {
+            body {
+                font-size: 18px;
+            }
+        }
+
+        /* High-resolution display styles */
+        @media (-webkit-min-device-pixel-ratio: 2),
+        (min-resolution: 192dpi) {
+            body {
+                font-size: 24px;
+            }
+        }
 
 .topnav-container
 {
@@ -86,17 +114,20 @@ h1 {text-align: center; font-size: 24px;}
 h2 {text-align: center;}
 h3 {text-align: center;}
 p {text-align: center; padding-left: 5%; padding-right: 5%;}
+img{object-fit: contain;}
 
 .text-block {
-  font-size: 11px;
   background-color: #F2F4F2;
   color: rgb(20, 20, 20); 
+  padding: 10px;
 }
 
 .flex-section {
-  display: grid;
+  display: flex;
   align-items: center;
-  grid-template-columns: 70% auto;
+  grid-template-columns: 70% 30%;
+  position: relative;
+  margin: 1px;
 }
 
 .text-block-2 {
@@ -104,7 +135,6 @@ p {text-align: center; padding-left: 5%; padding-right: 5%;}
   display: flex;
   float: center;
   flex-wrap: wrap;
-  font-size: 20px;
   background-color: #c4c4c4;
   color: rgb(20, 20, 20);
   padding-bottom: 50px;
@@ -123,7 +153,6 @@ p {text-align: center; padding-left: 5%; padding-right: 5%;}
   right: 20px;
   background-color: #dedede;
   color: rgb(20, 20, 20);
-  font-size: 15px;
   padding-left: 20%;
   padding-right: 5%;
   padding-top: 50px;
@@ -151,19 +180,20 @@ p {text-align: center; padding-left: 5%; padding-right: 5%;}
 
 
 .container {
-  align-content: center;
+  align-content: wrap;
   display: grid;
-  flex-wrap: wrap;
+  overflow: auto;
   gap: 5.2%;
   grid-template-columns: 20% 20% 20% 20%;
   padding-top: 10%;
-  padding-bottom: 7%;
+  padding-bottom: 20%;
   padding-left: 2.3%;
   padding-right: -1%;
+  position: relative;
 }
 .container div {
   padding: 2px;
-  font-size: 14px;
+  font-size: 11px;
   text-align: center;
 }
 
@@ -175,19 +205,18 @@ p {text-align: center; padding-left: 5%; padding-right: 5%;}
 
 .right-side-2 {
   padding-left: 75px;
-  font-size: 14px;
+  font-size: 11px;
   text-align: center;
 }
 
-
-
 .logos { 
   background-color: #ffffff;
+  padding: 0.5%;
   font-size: 14px;
   display: flex;
   flex-wrap: wrap;
-  margin-left: auto;
-  margin-right: auto;
   justify-content: center;
   align-items: center;
+  position: absolute;
+  float: left;
 }
