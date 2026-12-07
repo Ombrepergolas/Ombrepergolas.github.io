@@ -116,23 +116,22 @@ h3 {text-align: center;}
 p {text-align: center; padding-left: 5%; padding-right: 5%;}
 img{object-fit: contain;}
 
-.text-block {
-  background-color: #F2F4F2;
-  color: rgb(20, 20, 20); 
-  padding: 10px;
-}
-
 .flex-section {
   display: flex;
   align-items: center;
-  grid-template-columns: 70% 30%;
   position: relative;
   margin: 1px;
 }
 
+.text-block {
+  background-color: #FFFFFF;
+  color: rgb(20, 20, 20); 
+  padding: 10px;
+}
+
 .text-block-2 {
   text-align: center;
-  display: flex;
+  display: block;
   float: center;
   flex-wrap: wrap;
   background-color: #c4c4c4;
@@ -144,19 +143,13 @@ img{object-fit: contain;}
 
 .text-block-3 {
   text-align: center;
-  display: flex;
-  flex-wrap: wrap;
-  margin-left: auto;
-  margin-right: auto;
-  bottom: 100px;
-  top: 100px;
-  right: 20px;
-  background-color: #dedede;
+  display: block;
+  background-color: #F2F4F2;
   color: rgb(20, 20, 20);
-  padding-left: 20%;
+  padding-left: 5%;
   padding-right: 5%;
-  padding-top: 50px;
-  padding-bottom: 50px;
+  padding-top: 5%;
+  padding-bottom: 5%;
 }
 
 .image-aboutme-layout {
@@ -183,6 +176,7 @@ img{object-fit: contain;}
   align-content: wrap;
   display: grid;
   overflow: auto;
+  min-height: 100vh;
   gap: 5.2%;
   grid-template-columns: 20% 20% 20% 20%;
   padding-top: 10%;
