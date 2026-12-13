@@ -142,6 +142,7 @@ img{object-fit: contain;}
   flex: 1 0 100%;
   scroll-snap-align: start;
   object-fit: cover;
+  animation: slide 16s infinite;
 }
 
 .slider-nav {
@@ -151,6 +152,36 @@ img{object-fit: contain;}
   bottom: 2.3rem;
   left: 40rem;
   z-index: 1;
+}
+
+@keyframes slide {
+  0%{
+    transform:translateX(0);
+  }
+  25%{
+    transform:translateX(0);
+  }
+  30%{
+    transform:translateX(-100%);
+  }
+  50%{
+    transform:translateX(-100%);
+  }
+  55%{
+    transform:translateX(-200%);
+  }
+  75%{
+    transform:translateX(-200%);
+  }
+  80%{
+    transform:translateX(-300%);
+  }
+  90%{
+    transform:translateX(-300%);
+  }
+  100%{
+    transform:translateX(0);
+  }
 }
 
 .slider-nav a {
