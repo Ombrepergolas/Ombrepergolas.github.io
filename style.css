@@ -7,28 +7,28 @@ body {
 
 @media (min-width: 992px) {
   body {
-    font-size: 24px;
+    font-size: 11px;
   }
 } 
 
         /* Mobile styles */
         @media (max-width: 480px) {
             body {
-                font-size: 14px;
+                font-size: 11px;
             }
         }
 
         /* Tablet styles */
         @media (min-width: 481px) and (max-width: 768px) {
             body {
-                font-size: 16px;
+                font-size: 12px;
             }
         }
 
         /* Desktop styles */
         @media (min-width: 769px) {
             body {
-                font-size: 18px;
+                font-size: 14px;
             }
         }
 
@@ -36,7 +36,7 @@ body {
         @media (-webkit-min-device-pixel-ratio: 2),
         (min-resolution: 192dpi) {
             body {
-                font-size: 24px;
+                font-size: 16px;
             }
         }
 
@@ -62,7 +62,7 @@ body {
   text-align: center;
   overflow: auto;
   text-decoration: none;
-  font-size: 25px;
+  font-size: 14px;
 }
 
 .topnav a:hover {
@@ -87,7 +87,7 @@ button:hover {
   text-align: center;
   text-decoration: none;
   display: flex;
-  font-size: 20px;
+  font-size: 13px;
   margin: 4px 2px;
   cursor: pointer;
 }
@@ -136,14 +136,13 @@ img{object-fit: contain;}
   overflow-x: hidden;
   scroll-snap-type: x mandatory;
   scroll-behavior: smooth;
-  border-radius: 1rem;
   -webkit-overflow-scrolling: touch;
 }
 .slider img {
   flex: 1 0 100%;
   scroll-snap-align: start;
   object-fit: cover;
-  animation: slide 16s infinite;
+  /* animation: slide 16s infinite; */
 }
 
 .slider-nav {
