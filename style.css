@@ -210,18 +210,6 @@ img{object-fit: contain;}
 .text-block-2 {
   text-align: center;
   display: block;
-  float: center;
-  flex-wrap: wrap;
-  background-color: #c4c4c4;
-  color: rgb(20, 20, 20);
-  padding-bottom: 50px;
-  justify-content: center;
-  align-items: center;
-}
-
-.text-block-3 {
-  text-align: center;
-  display: block;
   background-color: #F2F4F2;
   color: rgb(20, 20, 20);
   padding-left: 5%;
@@ -282,11 +270,15 @@ img{object-fit: contain;}
 {
   display: flex;
   vertical-align: middle;
-  border: 4px;
   padding: 1%;
 }
 .aligned-text-images img {
   float:right;
+}
+
+.aligned-text-images p {
+  padding-left: 3%;
+  padding-right: 3%;
 }
 
 .logos { 
@@ -296,6 +288,5 @@ img{object-fit: contain;}
   flex-wrap: wrap;
   justify-content: center;
   align-items: center;
-  /* Absolute position normally */
   position: absolute;
 }
