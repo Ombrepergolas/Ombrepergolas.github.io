@@ -1,6 +1,6 @@
 body {
   color: rgb(33, 33, 33);
-  font-family: 'Times New Roman', Times, serif;
+  font-family: 'EB Garamond';
   word-wrap: break-word;
   margin: 0;
 }
@@ -47,7 +47,7 @@ body {
 }
 .topnav {
   background-color: #EAEAEA;
-  font-family: 'Times New Roman', Times, serif;
+  font-family: 'EB Garamond';
   overflow: auto;
   display: block;
   /* padding: 30px 20px; */
@@ -58,6 +58,7 @@ body {
   float: center;
   color: #1f1f1f;
   padding: 2% 3%;
+  /* padding: 20px 70px; */
   text-align: center;
   overflow: auto;
   text-decoration: none;
@@ -252,6 +253,13 @@ img{object-fit: contain;}
   padding: 2px;
   font-size: 11px;
   text-align: center;
+}
+
+.image-gallery img {
+  display: block;
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
 }
 
 .right-side {
