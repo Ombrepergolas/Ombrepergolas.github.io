@@ -1,6 +1,6 @@
 body {
   color: rgb(33, 33, 33);
-  font-family: 'EB Garamond';
+  font-family: 'Times New Roman', Times, serif;
   word-wrap: break-word;
   margin: 0;
 }
@@ -47,7 +47,7 @@ body {
 }
 .topnav {
   background-color: #EAEAEA;
-  font-family: 'EB Garamond';
+  font-family: 'Times New Roman', Times, serif;
   overflow: auto;
   display: block;
   /* padding: 30px 20px; */
@@ -58,7 +58,6 @@ body {
   float: center;
   color: #1f1f1f;
   padding: 2% 3%;
-  /* padding: 20px 70px; */
   text-align: center;
   overflow: auto;
   text-decoration: none;
