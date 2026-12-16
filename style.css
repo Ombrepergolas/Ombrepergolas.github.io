@@ -142,6 +142,9 @@ img{object-fit: contain;}
   flex: 1 0 100%;
   scroll-snap-align: start;
   object-fit: cover;
+  display: block;
+  height: 100%;
+  width: 100%;
   /* animation: slide 16s infinite; */
 }
 
@@ -294,5 +297,5 @@ img{object-fit: contain;}
   flex-wrap: wrap;
   justify-content: center;
   align-items: center;
-  position: absolute;
+  position: static;
 }
