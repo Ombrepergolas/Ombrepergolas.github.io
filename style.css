@@ -244,6 +244,7 @@ img{object-fit: contain;}
   align-content: center;
   display: grid;
   overflow: hidden;
+  top: 0;
   gap: 5.2%;
   grid-template-columns: 20% 20% 20% 20%;
   padding-top: 10%;
@@ -260,7 +261,7 @@ img{object-fit: contain;}
 
 .image-gallery img {
   display: block;
-  height: 100%;
+  height: auto;
   width: 100%;
   object-fit: cover;
 }
@@ -292,10 +293,11 @@ img{object-fit: contain;}
 
 .logos { 
   background-color: #ffffff;
-  padding: 0.5%;
+  overflow: hidden;
+  bottom: 0;
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
   align-items: center;
-  position: static;
+  position: relative;
 }
