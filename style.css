@@ -3,6 +3,7 @@ body {
   font-family: 'EB Garamond';
   word-wrap: break-word;
   margin: 0;
+  color: #55656A;
 }
 
 @media (min-width: 992px) {
@@ -11,28 +12,28 @@ body {
   }
 } 
 
-        /* Mobile styles */
+        /* Mobile */
         @media (max-width: 480px) {
             body {
                 font-size: 11px;
             }
         }
 
-        /* Tablet styles */
+        /* Tablet */
         @media (min-width: 481px) and (max-width: 768px) {
             body {
                 font-size: 12px;
             }
         }
 
-        /* Desktop styles */
+        /* Desktop */
         @media (min-width: 769px) {
             body {
                 font-size: 14px;
             }
         }
 
-        /* High-resolution display styles */
+        /* High-resolution display*/
         @media (-webkit-min-device-pixel-ratio: 2),
         (min-resolution: 192dpi) {
             body {
@@ -50,7 +51,6 @@ body {
   font-family: 'EB Garamond';
   overflow: auto;
   display: block;
-  /* padding: 30px 20px; */
   padding: 1.18% 1%;
 }
 
@@ -58,7 +58,6 @@ body {
   float: center;
   color: #1f1f1f;
   padding: 2% 3%;
-  /* padding: 20px 70px; */
   text-align: center;
   overflow: auto;
   text-decoration: none;
@@ -247,15 +246,17 @@ img{object-fit: contain;}
   top: 0;
   gap: 5.2%;
   grid-template-columns: 20% 20% 20% 20%;
+  grid-template-rows: 20% 20% 20% 20%;
   padding-top: 10%;
   padding-bottom: 10%;
   padding-left: 2.3%;
   padding-right: -1%;
   position: relative;
+  min-width: 0;
+  overflow-wrap: anywhere;
 }
 .image-gallery div {
   padding: 2px;
-  font-size: 11px;
   text-align: center;
 }
 
