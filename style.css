@@ -267,16 +267,6 @@ img{object-fit: contain;}
   object-fit: cover;
 }
 
-.right-side {
-  padding-left: 25px;
-  text-align: center;
-}
-
-.right-side-2 {
-  padding-left: 75px;
-  text-align: center;
-}
-
 .aligned-text-images
 {
   display: flex;
