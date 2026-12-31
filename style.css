@@ -210,12 +210,24 @@ img{object-fit: contain;}
   display: block;
   background-color: #F2F4F2;
   color: #55656A;
-  color: rgb(20, 20, 20);
   padding-left: 5%;
   padding-right: 5%;
   padding-top: 5%;
   padding-bottom: 5%;
 }
+
+.text-block-3 {
+  text-align: center;
+  display: block;
+  background-color: #82703C;
+  color: #ffffff;
+  font-size: 40px;
+  padding-left: 5%;
+  padding-right: 5%;
+  padding-top: 5%;
+  padding-bottom: 5%;
+}
+
 
 .image-aboutme-layout {
   display: flex;
