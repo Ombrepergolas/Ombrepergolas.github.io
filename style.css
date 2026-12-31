@@ -47,7 +47,7 @@ body {
   overflow: auto;
 }
 .topnav {
-  background-color: #EAEAEA;
+  background-color: #F1F2EF;
   font-family: 'EB Garamond';
   overflow: auto;
   display: block;
@@ -65,7 +65,7 @@ body {
 }
 
 .topnav a:hover {
-  background-color: #ddd;
+  background-color: #ffffff;
   color: rgb(31, 31, 31);
 }
 
