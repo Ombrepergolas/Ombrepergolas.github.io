@@ -210,10 +210,11 @@ img{object-fit: contain;}
   display: block;
   background-color: #F2F4F2;
   color: #55656A;
+  font-size: 40px;
   padding-left: 5%;
   padding-right: 5%;
-  padding-top: 5%;
-  padding-bottom: 5%;
+  padding-top: 3%;
+  padding-bottom: 3%;
 }
 
 .text-block-3 {
@@ -224,8 +225,8 @@ img{object-fit: contain;}
   font-size: 40px;
   padding-left: 5%;
   padding-right: 5%;
-  padding-top: 5%;
-  padding-bottom: 5%;
+  padding-top: 3%;
+  padding-bottom: 2%;
 }
 
 
