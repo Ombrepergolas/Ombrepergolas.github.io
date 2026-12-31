@@ -75,7 +75,7 @@ body {
 }
 
 button:hover {
-  animation: pulse 1s infinite; /* Play the pulse animation continuously on hover */
+  animation: pulse 1s infinite;
 }
 
 .button {
@@ -210,7 +210,7 @@ img{object-fit: contain;}
   display: block;
   background-color: #F2F4F2;
   color: #55656A;
-  font-size: 40px;
+  font-size: 30px;
   padding-left: 5%;
   padding-right: 5%;
   padding-top: 3%;
@@ -222,7 +222,7 @@ img{object-fit: contain;}
   display: block;
   background-color: #82703C;
   color: #ffffff;
-  font-size: 40px;
+  font-size: 30px;
   padding-left: 5%;
   padding-right: 5%;
   padding-top: 3%;
@@ -259,7 +259,7 @@ img{object-fit: contain;}
   gap: 5.2%;
   grid-template-columns: 20% 20% 20% 20%;
   grid-template-rows: 20% 20% 20% 20%;
-  padding-bottom: 10%;
+  padding-bottom: 5%;
   padding-left: 2.3%;
   padding-right: -1%;
   position: relative;
