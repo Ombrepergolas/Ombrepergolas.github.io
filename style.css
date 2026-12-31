@@ -178,9 +178,6 @@ img{object-fit: contain;}
   80%{
     transform:translateX(-300%);
   }
-  /* 90%{
-    transform:translateX(-300%);
-  } */
   90%{
     transform:translateX(0);
   }
@@ -212,6 +209,7 @@ img{object-fit: contain;}
   text-align: center;
   display: block;
   background-color: #F2F4F2;
+  color: #55656A;
   color: rgb(20, 20, 20);
   padding-left: 5%;
   padding-right: 5%;
@@ -221,6 +219,7 @@ img{object-fit: contain;}
 
 .image-aboutme-layout {
   display: flex;
+  color: #55656A;
   line-height: 0;
   flex-wrap: wrap;
   margin-left: auto;
